@@ -1,0 +1,5 @@
+{
+  "name": "Cinematic Product Ad Generator",
+  "description": "An application that transforms a product image into a cinematic advertisement based on a dynamic prompt generated from the image itself.",
+  "requestFramePermissions": []
+}
